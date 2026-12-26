@@ -1,0 +1,10 @@
+
+.env
+logs/
+outputs/
+bin/
+obj/
+*.user
+data/
+__pycache__/
+src/__pycache__/
