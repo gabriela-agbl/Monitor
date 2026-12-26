@@ -2,6 +2,7 @@ from src.arquivos import obter_data, salvar_json
 from src.extracao import extrair
 from src.log import executar_etapa
 
+
 def main(log):
     data = obter_data()
     falhas = extrair(data)

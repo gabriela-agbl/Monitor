@@ -1,6 +1,7 @@
 from src.arquivos import caminho, ler_json, obter_data
 from src.log import executar_etapa
 
+
 def main(log):
     data = obter_data()
     resumo = ler_json(data, "resumo.json")

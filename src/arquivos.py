@@ -4,6 +4,7 @@ from datetime import date
 
 from src.config import RAIZ
 
+
 def obter_data() -> str:
     texto = sys.argv[1] if len(sys.argv) > 1 else date.today().isoformat()
     try:

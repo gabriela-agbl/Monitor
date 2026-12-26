@@ -2,6 +2,7 @@ from src.arquivos import ler_json, obter_data, salvar_json
 from src.consolidacao import consolidar
 from src.log import executar_etapa
 
+
 def main(log):
     data = obter_data()
     resumo = consolidar(ler_json(data, "falhas.json"))

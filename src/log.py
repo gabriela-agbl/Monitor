@@ -5,6 +5,7 @@ from logging.handlers import RotatingFileHandler
 
 from src.config import RAIZ
 
+
 def executar_etapa(nome: str, funcao):
     (RAIZ / "logs").mkdir(exist_ok=True)
     logging.basicConfig(

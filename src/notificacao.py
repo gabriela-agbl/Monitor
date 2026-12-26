@@ -4,7 +4,7 @@ import time
 
 import requests
 
-from src import config  # carrega o .env
+from src import config  # noqa: F401  (carrega o .env)
 
 log = logging.getLogger("notificacao")
 

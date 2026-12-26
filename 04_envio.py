@@ -2,6 +2,7 @@ from src.arquivos import caminho, obter_data
 from src.log import executar_etapa
 from src.notificacao import FalhaEnvio, enviar_discord
 
+
 def main(log):
     data = obter_data()
     texto = caminho(data, "relatorio.txt").read_text(encoding="utf-8")
